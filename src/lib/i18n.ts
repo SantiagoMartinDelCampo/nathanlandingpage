@@ -57,6 +57,12 @@ export const t = {
         "Personal projects and explorations, works in progress and experiments.",
       items: [
         {
+          name: "ValorAI",
+          description:
+            "AI-powered real estate platform for the Mexican market. Agents value properties with Google Gemini (price ranges, predictive valuation, photo-based analysis), generate listing descriptions, manage leads in an AI-scored CRM, and export professional valuation reports. AI is core to every feature, not an add-on, unlike incumbents like EasyBroker. Currently in development.",
+          tech: ["Next.js", "TypeScript", "Supabase", "Google Gemini AI", "Stripe"],
+        },
+        {
           name: "Hospital App",
           description:
             "SwiftUI mobile app for private hospitals in Mexico: patient portal with medical directory and appointment management. Researched HL7 FHIR & SMART on FHIR integration and defined a B2B SaaS go-to-market strategy with a progressive MVP roadmap.",
@@ -163,6 +169,12 @@ export const t = {
       subtitle:
         "Proyectos personales y exploraciones, trabajos en proceso y experimentos.",
       items: [
+        {
+          name: "ValorAI",
+          description:
+            "Plataforma inmobiliaria con IA para el mercado mexicano. Los agentes valúan propiedades con Google Gemini (rangos de precio, valuación predictiva, análisis de fotos), generan descripciones para portales, gestionan leads en un CRM con scoring por IA y exportan reportes de valuación profesionales. La IA es el núcleo de cada función, no un complemento, a diferencia de jugadores establecidos como EasyBroker. Actualmente en desarrollo.",
+          tech: ["Next.js", "TypeScript", "Supabase", "Google Gemini AI", "Stripe"],
+        },
         {
           name: "App para hospitales",
           description:
